@@ -98,4 +98,5 @@ Configs should be stored alongside the application code (GitOps).
 
 ---
 ## Credits
-Die verwendeten Icons sind Teil des [Kubernetes Community Repository](https://github.com/kubernetes/community) und lizenziert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Die verwendeten Icons sind Teil des [Kubernetes Community Repository](https://github.com/kubernetes/community) und lizenziert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- Außerdem Credits an [Julian Heissinger](https://github.com/JulianHeissinger) für die Ideengebung und ursprüngliche Dokumentation.
