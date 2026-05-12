@@ -95,3 +95,7 @@ Configs should be stored alongside the application code (GitOps).
 
 - **Minikube**: Used for quick local testing. It runs a single-node cluster.
 - **Kubectl**: The command-line interface (CLI) for K8s clusters. It accesses the cluster via the API server and is the most powerful way to control Kubernetes.
+
+---
+## Credits
+Die verwendeten Icons sind Teil des [Kubernetes Community Repository](https://github.com/kubernetes/community) und lizenziert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
